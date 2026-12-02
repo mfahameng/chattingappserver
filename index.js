@@ -24,7 +24,7 @@ io.on("connection", (socket) => {
   });
 
   socket.on("send", (packet) => {
-    io.to(packet.roomId).emit("message", packet);
+    io.to(packet.room).emit("message", packet);
   });
 });
 

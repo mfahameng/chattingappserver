@@ -24,6 +24,7 @@ io.on("connection", (socket) => {
   });
 
   socket.on("send", (packet) => {
+    console.log("Received packet:", packet);
     io.to(packet.room).emit("message", packet);
   });
 });
